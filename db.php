@@ -4,7 +4,7 @@ header("Content-Type: application/json; charset=UTF-8");
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db   = "hotel_guestbook"; 
+$db   = "mobileapps_2026B_maame_afriyie"; 
 
 $conn = new mysqli($host, $user, $pass, $db);
 
